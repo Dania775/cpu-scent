@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="da">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+        <title>Duftquiz | The Copenhagen Scent</title>
+
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/layout.css">
+    </head>
+
+    <body>
+
+        <!-- HEADER -->
+
+        <header>
+
+            <div class="top-bar">
+                <p>Dansk produceret · Luxury within reach</p>
+            </div>
+
+            <div class="navbar">
+
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="The Copenhagen Scent">
+                </a>
+
+                <nav aria-label="Hovednavigation">
+                    <ul class="nav-links">
+                        <li><a href="index.html">Forside</a></li>
+                        <li><a href="products.html">Parfumer</a></li>
+                        <li><a class="inactive-link" aria-disabled="true">Prøvepakke</a></li>
+                        <li><a href="quiz.html" class="active-link" aria-current="page">Quiz</a></li>
+                        <li><a href="about.html">Om os</a></li>
+                        <li><a class="inactive-link" aria-disabled="true">Kontakt os</a></li>
+                    </ul>
+                </nav>
+
+                <div class="nav-icons">
+
+                    <a class="icon-btn" href="products.html#product-search" aria-label="Søg efter parfume">
+                        <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="10.5" cy="10.5" r="6.5"/>
+                            <path d="M16 16L21 21"/>
+                        </svg>
+                    </a>
+
+                    <button class="icon-btn" type="button" aria-label="Indkøbskurv" disabled>
+                        <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 7H19L21 22H3L5 7Z"/>
+                            <path d="M8 9V5A4 4 0 0 1 16 5V9"/>
+                        </svg>
+                        <span>(0)</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- QUIZ -->
+
+        <main class="quiz-page container">
+
+            <section class="quiz-wrapper">
+
+                <div class="quiz-cover">
+                    <img src="images/duft.webp"
+                        alt="Citrus, vanilje, hvide blomster og træ på en grøn baggrund">
+                </div>
+
+                <div class="quiz-panel">
+
+                    <div id="quiz-start">
+
+                        <span class="quiz-label">FIND DIN DUFT</span>
+
+                        <h1>
+                            Din næste parfume<br>
+                            <em>starter her.</em>
+                        </h1>
+
+                        <p>
+                            Svar på et par spørgsmål om dine duftpræferencer.
+                            <br>
+                            Få inspiration til en duft, der passer til dig.
+                        </p>
+
+                        <button id="start-quiz" class="btn btn-primary" type="button" disabled>
+                            Tag quizzen <span>→</span>
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer id="contact">
+
+            <div class="footer-grid container">
+
+                <div class="footer-brand">
+
+                    <a href="index.html">
+                        <img src="images/logo.svg" alt="The Copenhagen Scent">
+                    </a>
+
+                    <p>Luxury within reach</p>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Kundeservice</h3>
+
+                    <ul>
+
+                        <li>
+                            <a class="inactive-link" aria-disabled="true">
+                                Kontakt os
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://thecopenhagenscent.dk/policies/terms-of-service"
+                                    target="_blank" rel="noopener noreferrer">
+                                Retur og levering
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://dk.trustpilot.com/review/thecopenhagenscent.dk?languages=all"
+                                    target="_blank" rel="noopener noreferrer">
+                                Kundeanmeldelser
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Om os</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="about.html">
+                                Virksomheden
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html#kvalitet">
+                                Kvalitet og produktion
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Følg os</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="https://www.instagram.com/thecopenhagenscent/?hl=en"
+                                    target="_blank" rel="noopener noreferrer">
+                                Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.facebook.com/p/The-Copenhagen-Scent-61561004606029/"
+                                    target="_blank" rel="noopener noreferrer">
+                                Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.tiktok.com/discover/the-copenhagen-scent"
+                                    target="_blank" rel="noopener noreferrer">
+                                TikTok
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom container">
+                <p>© The Copenhagen Scent</p>
+            </div>
+
+        </footer>
+
+    </body>
+
+</html>

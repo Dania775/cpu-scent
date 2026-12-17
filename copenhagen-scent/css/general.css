@@ -1,0 +1,687 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap");
+
+:root {
+    --green: #344737;
+    --brown: #493A32;
+    --beige: #F3EFE7;
+    --white: #FFFFFF;
+    --font-heading: "Cormorant Garamond", serif;
+    --font-body: "Inter", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--beige);
+    color: var(--green);
+    font-family: var(--font-body);
+    font-size: 16px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 64px;
+}
+
+h2 {
+    font-size: 42px;
+}
+
+h3 {
+    font-size: 28px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Knapper */
+button,
+.btn {
+    font-family: var(--font-body);
+    font-size: 14px;
+    border-radius: 50px;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.btn-primary {
+    background-color: var(--green);
+    color: var(--white);
+    border: 1px solid var(--green);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--green);
+    border: 1px solid var(--green);
+}
+
+.btn-light {
+    background-color: var(--beige);
+    color: var(--green);
+    border: 1px solid var(--beige);
+}
+
+/* Header og navigation */
+.top-bar {
+    background-color: var(--green);
+    color: var(--beige);
+    text-align: center;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+header {
+    background-color: var(--beige);
+    border-bottom: 1px solid rgba(52, 71, 55, 0.1);
+}
+
+.logo img {
+    width: 210px;
+    height: auto;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: var(--green);
+}
+
+.icon-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--green);
+}
+
+/* Hero */
+.hero-content {
+    background-color: var(--green);
+    color: var(--beige);
+}
+
+.hero-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.hero .btn {
+    align-self: flex-start;
+}
+
+/* Populære parfumer */
+.section-heading a {
+    font-size: 14px;
+}
+
+.product-card p {
+    font-size: 13px;
+}
+
+.product-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Forsidens quiz */
+.quiz-content {
+    background-color: #E3E5D9;
+    color: var(--green);
+}
+
+.quiz-content p {
+    font-size: 14px;
+}
+
+.quiz-content .btn {
+    align-self: flex-start;
+}
+
+/* Prøvepakke */
+.sample-content {
+    background-color: var(--green);
+    color: var(--beige);
+}
+
+.sample-content p {
+    font-size: 14px;
+}
+
+.sample-content .btn {
+    align-self: flex-start;
+}
+
+/* Kundeanmeldelser */
+.review-card {
+    background-color: #E2E5D9;
+    border: none;
+    border-radius: 6px;
+    padding: 24px;
+}
+
+.review-card h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.review-card p {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: var(--green);
+    color: var(--beige);
+}
+
+.footer-brand img {
+    width: 210px;
+    filter: brightness(0) invert(1);
+}
+
+.footer-brand p {
+    font-family: var(--font-heading);
+    font-style: italic;
+    font-size: 20px;
+    margin-top: 24px;
+}
+
+.footer-column h3 {
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+
+.footer-column a {
+    font-size: 13px;
+}
+
+.footer-column li {
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 11px;
+    text-align: right;
+}
+
+/* Produktoversigt */
+.shop-intro {
+    text-align: center;
+}
+
+.breadcrumb {
+    text-align: left;
+    font-size: 12px;
+}
+
+.shop-intro h1 {
+    font-size: 52px;
+}
+
+.shop-intro p {
+    font-size: 14px;
+}
+
+/* Filtrering */
+.shop-filters input,
+.shop-filters select {
+    background-color: var(--white);
+    color: var(--green);
+    border: 1px solid #E0DDD5;
+    padding: 12px;
+    font-family: var(--font-body);
+    font-size: 12px;
+}
+
+.shop-filters p {
+    font-size: 13px;
+}
+
+/* Produktkategorier */
+.category-heading h2 {
+    font-size: 36px;
+}
+
+.category-heading p,
+.category-heading span {
+    font-size: 12px;
+}
+
+.shop-category {
+    border-top: 1px solid #DDD9D0;
+}
+
+#women .category-heading {
+    border-left: 5px solid #DCC0AD;
+}
+
+#men .category-heading {
+    border-left: 5px solid var(--brown);
+}
+
+#unisex .category-heading {
+    border-left: 5px solid #B9B9B2;
+}
+
+/* Produktkort */
+.shop-image img {
+    aspect-ratio: 4 / 4.8;
+    object-fit: cover;
+}
+
+.shop-card p {
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.cart-button {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    border-radius: 2px;
+    width: 100%;
+    font-size: 13px;
+    padding: 10px;
+    margin-top: 8px;
+}
+
+.shop-filters select {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 44px;
+    min-width: 130px;
+    padding: 12px 32px 12px 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23344737' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+}
+
+.shop-category[hidden] {
+    display: none;
+}
+
+.shop-filters select:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.category-buttons .btn:hover {
+    background-color: var(--green);
+    color: var(--white);
+}
+
+/* Single View */
+.single-content h1 {
+    font-size: 58px;
+    line-height: 1.1;
+}
+
+#product-category {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+#product-inspired {
+    font-size: 14px;
+    font-style: italic;
+}
+
+#product-price {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+#product-size {
+    font-size: 13px;
+}
+
+
+#product-description {
+    font-size: 14px;
+    line-height: 1.8;
+    white-space: pre-line;
+}
+
+.single-image img {
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+}
+
+/* Duftnoter */
+.fragrance-notes h2 {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.note {
+    border-bottom: 1px solid #DDD9D0;
+    padding: 12px 0;
+}
+
+.note h3 {
+    font-size: 22px;
+}
+
+.note p {
+    font-size: 13px;
+}
+
+.single-content details {
+    border-bottom: 1px solid #DDD9D0;
+    padding: 14px 0;
+    font-size: 14px;
+}
+
+.single-content summary {
+    cursor: pointer;
+}
+
+.single-content details a {
+    display: block;
+    margin-top: 12px;
+}
+
+.single-grid[hidden] {
+    display: none;
+}
+
+.nav-links .active-link {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 1px;
+}
+
+/* Duftquiz */
+.quiz-panel {
+    background-color: #E3E5D9;
+    color: var(--green);
+    text-align: center;
+}
+
+.quiz-label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+}
+
+.quiz-panel h1 {
+    font-family: var(--font-heading);
+    font-size: 58px;
+    line-height: 1.1;
+    font-weight: 400;
+    margin: 24px 0;
+}
+
+.quiz-panel p {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+#start-quiz {
+    margin-top: 40px;
+}
+
+.quiz-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Trustpilot */
+.trustpilot-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #344737;
+}
+
+.trustpilot-star {
+    color: #00B67A;
+    font-size: 26px;
+}
+
+.trustpilot-link strong {
+    color: #191919;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.trustpilot-link:hover {
+    text-decoration: underline;
+}
+
+.product-trustpilot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 12px;
+    color: #344737;
+    margin-top: 4px;
+}
+
+.product-trustpilot strong {
+    color: #191919;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.product-trustpilot:hover {
+    text-decoration: underline;
+}
+
+/* Typografi og produktkort */
+p {
+    line-height: 1.6;
+}
+
+input,
+select,
+button {
+    font-size: 14px;
+}
+
+.hero-content h1 {
+    font-size: clamp(32px, 3.2vw, 48px);
+    line-height: 1.2;
+}
+
+.product-card h3,
+.shop-card h3 {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.product-card h3 {
+    margin-top: 8px;
+}
+
+.product-card .inspired-by,
+.shop-card .inspired-by {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.product-card .product-size,
+.shop-card .product-size {
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.product-card .price,
+.shop-card .product-title strong {
+    font-family: var(--font-body);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.product-card .price {
+    margin-top: 5px;
+}
+
+.quiz-content h2,
+.sample-content h2 {
+    font-size: 36px;
+}
+
+/* Om os */
+.about-intro {
+    text-align: center;
+}
+
+.about-intro h1 {
+    font-size: 42px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+}
+
+.about-intro h2 {
+    font-size: 24px;
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.about-intro p {
+    font-size: 14px;
+}
+
+.about-copy h3 {
+    font-size: 30px;
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.about-copy p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+}
+
+.danish-production h2 {
+    font-size: 36px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.danish-production p {
+    font-size: 16px;
+}
+
+/* Interaktion og tilgængelighed */
+.inactive-link {
+    pointer-events: none;
+    cursor: default;
+}
+
+button:disabled {
+    cursor: default;
+    opacity: 1;
+}
+
+.product-card img,
+.shop-card img,
+.btn-primary,
+.btn-secondary {
+    transition: filter 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+}
+
+@media (hover: hover) {
+    .product-card:hover img,
+    .shop-card .product-link:hover img {
+        filter: brightness(0.94);
+    }
+
+    .btn-primary:not(:disabled):hover {
+        filter: brightness(0.88);
+    }
+
+    .btn-secondary:hover {
+        background-color: var(--green);
+        color: var(--white);
+    }
+
+    .nav-links a[href]:hover,
+    footer a[href]:hover {
+        text-decoration: underline;
+        text-underline-offset: 5px;
+    }
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 4px;
+}
+
+footer a:focus-visible,
+.hero-content a:focus-visible,
+.sample-content a:focus-visible {
+    outline-color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}

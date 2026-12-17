@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="da">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="images/favicon.png?v=2">
+
+        <title>Forside | The Copenhagen Scent</title>
+
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/layout.css">
+    </head>
+
+    <body>
+
+        <header>
+
+            <div class="top-bar">
+                <p>Dansk produceret · Luxury within reach</p>
+            </div>
+
+            <div class="navbar">
+
+                <a href="index.html" class="logo">
+                    <img src="images/logo.svg" alt="The Copenhagen Scent">
+                </a>
+
+                <nav aria-label="Hovednavigation">
+                    <ul class="nav-links">
+                        <li> <a href="index.html" class="active-link" aria-current="page">Forside</a> </li>
+                        <li> <a href="products.html">Parfumer</a> </li>
+                        <li> <a class="inactive-link" aria-disabled="true">Prøvepakke</a> </li>
+                        <li> <a href="quiz.html">Quiz</a> </li>
+                        <li> <a href="about.html">Om os</a> </li>
+                        <li> <a class="inactive-link" aria-disabled="true">Kontakt os</a> </li>
+                    </ul>
+                </nav>
+
+                <div class="nav-icons">
+
+                    <a class="icon-btn" href="products.html#product-search" aria-label="Søg efter parfume">
+                        <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="10.5" cy="10.5" r="6.5"/>
+                            <path d="M16 16L21 21"/>
+                        </svg>
+                    </a>
+
+                    <button class="icon-btn" type="button" aria-label="Indkøbskurv" disabled>
+                        <svg width="22" height="22" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 7H19L21 22H3L5 7Z"/>
+                            <path d="M8 9V5A4 4 0 0 1 16 5V9"/>
+                        </svg>
+                        <span>(0)</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </header>
+        <main class="home-page">
+            <section class="hero container">
+
+                <div class="hero-content">
+
+                    <span class="hero-label">THE COPENHAGEN SCENT</span>
+
+                    <h1>Find din næste <em>duft.</em></h1>
+                    <p>
+                        Inspireret af ikoniske dufte.<br>
+                        Eksklusive dufte til en pris, der giver mening.
+                    </p>
+
+                    <a href="products.html" class="btn btn-light">
+                        Se parfumer <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="hero-image">
+                    <img src="images/hero.webp" alt="Parfume">
+                </div>
+
+            </section>
+            <section class="popular-products container">
+
+                <div class="section-heading">
+                    <h2>Populære parfumer</h2>
+                    <a href="products.html">Se alle dufte →</a>
+                </div>
+
+                <div class="product-grid" id="featured-products">
+                </div>
+
+                <div class="view-all">
+                    <a href="products.html" class="btn btn-primary">
+                        Se alle
+                    </a>
+                </div>
+
+            </section>
+            <section class="quiz-section container">
+
+                <div class="quiz-image">
+                    <img src="images/quiz.webp" alt="Tre parfumeflasker fra The Copenhagen Scent">
+                </div>
+
+                <div class="quiz-content">
+
+                    <h2>Find din duft</h2>
+
+                    <p>
+                        Er du til friske, varme eller blomstrede dufte?
+                        <br>
+                        Tag vores quiz og find inspiration til dit valg.
+                    </p>
+
+                    <a href="quiz.html" class="btn btn-primary">
+                        Tag quizzen <span>→</span>
+                    </a>
+
+                </div>
+
+            </section>
+            <section class="reviews-section container">
+
+                <div class="reviews-heading">
+
+                    <h2>Det siger vores kunder</h2>
+
+                    <a class="trustpilot-link"
+                            href="https://dk.trustpilot.com/review/thecopenhagenscent.dk?languages=all"
+                            target="_blank"
+                            rel="noopener noreferrer">
+
+                        <span class="trustpilot-star" aria-hidden="true">★</span>
+                        <strong>Trustpilot</strong>
+                        <span>Se alle anmeldelser →</span>
+
+                    </a>
+
+                </div>
+
+                <div class="reviews-grid">
+
+                    <article class="review-card">
+                        <h3>Jens Ole Steenberg</h3>
+                        <p>God duft, god pris, hurtig ekspedition! Det siger vist det meste.</p>
+                    </article>
+
+                    <article class="review-card">
+                        <h3>Marko Milosavljevic</h3>
+                        <p>Synes simpelthen det har været en fornøjelse at handle hos Copenhagenscent. Hurtig levering og god duft. Kæmpe anbefaling herfra!</p>
+                    </article>
+
+                    <article class="review-card">
+                        <h3>Jacob Kramer Sommer</h3>
+                        <p>Vildt god kundeservice, bedste parfumer til pengene! fik 3 parfumer til en designer parfumes pris!</p>
+                    </article>
+
+                </div>
+
+            </section>
+            <section class="sample-section container" id="sample">
+
+                <div class="sample-content">
+
+                    <h2>Prøv duftene hjemme</h2>
+
+                    <p>
+                        Find din favorit med en prøvepakke,
+                        <br>
+                        før du vælger en parfume i fuld størrelse.
+                    </p>
+
+                    <a class="btn btn-light inactive-link" aria-disabled="true">
+                        Se prøvepakke <span>→</span>
+                    </a>
+
+                </div>
+
+                <div class="sample-image">
+                    <img src="images/sample.webp" alt="Prøvepakke med parfumer">
+                </div>
+
+            </section>
+
+        </main>
+
+        <footer id="contact">
+
+            <div class="footer-grid container">
+
+                <div class="footer-brand">
+
+                    <a href="index.html">
+                        <img src="images/logo.svg" alt="The Copenhagen Scent">
+                    </a>
+
+                    <p>Luxury within reach</p>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Kundeservice</h3>
+
+                    <ul>
+
+                        <li>
+                            <a class="inactive-link" aria-disabled="true">
+                                Kontakt os
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://thecopenhagenscent.dk/policies/terms-of-service"
+                                    target="_blank" rel="noopener noreferrer">
+                                Retur og levering
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://dk.trustpilot.com/review/thecopenhagenscent.dk?languages=all"
+                                    target="_blank" rel="noopener noreferrer">
+                                Kundeanmeldelser
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Om os</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="about.html">
+                                Virksomheden
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="about.html#kvalitet">
+                                Kvalitet og produktion
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+                <div class="footer-column">
+
+                    <h3>Følg os</h3>
+
+                    <ul>
+
+                        <li>
+                            <a href="https://www.instagram.com/thecopenhagenscent/?hl=en"
+                                    target="_blank" rel="noopener noreferrer">
+                                Instagram
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.facebook.com/p/The-Copenhagen-Scent-61561004606029/"
+                                    target="_blank" rel="noopener noreferrer">
+                                Facebook
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="https://www.tiktok.com/discover/the-copenhagen-scent"
+                                    target="_blank" rel="noopener noreferrer">
+                                TikTok
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom container">
+                <p>© The Copenhagen Scent</p>
+            </div>
+
+        </footer>
+        <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+        <script src="js/supabase.js"></script>
+        <script src="js/index.js"></script>
+    </body>
+</html>
